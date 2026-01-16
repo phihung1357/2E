@@ -1,0 +1,258 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #222;
+}
+
+.container {
+  width: 900px;
+  max-width: 92%;
+  margin: 26px auto;
+}
+
+.container.narrow {
+  width: 760px;
+}
+
+.hero {
+  background: #2c9bf0;
+  border-radius: 8px;
+  padding: 28px 26px 18px;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.06) inset;
+}
+
+.hero h1 {
+  margin: 0 0 18px;
+  font-size: 40px;
+  color: #fff;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.student-line-1 {
+  margin: 10px 0;
+  font-size: 22px;
+}
+
+.student-line-2 {
+  margin: 10px 0;
+  font-size: 22px;
+}
+
+.student-line-1 .label {
+  font-weight: 800;
+  color: #25507d;
+}
+
+.student-line-2 .label {
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.student-line-1 .value-name {
+  font-weight: 800;
+  color: #25507d;
+}
+
+.student-line-2 .value-id {
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.nav {
+  margin-top: 12px;
+}
+
+.nav a {
+  text-decoration: none;
+  font-weight: 800;
+  margin-right: 18px;
+  color: #ffffff;
+}
+
+.nav a.active {
+  font-style: italic;
+}
+
+.card {
+  margin-top: 18px;
+  border: 1px solid #e7e7e7;
+  border-top: 0;
+  padding: 18px 18px 12px;
+  background: #fff;
+}
+
+.card h2 {
+  margin: 0 0 10px;
+  font-size: 30px;
+  color: #333;
+}
+
+.highlight {
+  display: flex;
+  align-items: center;
+  background: #f7eedc;
+  padding: 8px 10px;
+  margin: 8px 0 10px;
+}
+
+.highlight .bar {
+  width: 6px;
+  height: 22px;
+  background: #f3a33a;
+  margin-right: 10px;
+}
+
+.highlight p {
+  margin: 0;
+  color: #d14b3a;
+  font-size: 16px;
+}
+
+.desc {
+  margin: 10px 0 14px;
+  color: #444;
+}
+
+.img-box {
+  width: 200px;
+  border: 1px solid #ddd;
+  padding: 0;
+  background: #fff;
+}
+
+.img-box img {
+  display: block;
+  width: 200px;
+  height: 300px;
+}
+
+.src {
+  margin-top: 10px;
+  color: #444;
+}
+
+.page-title {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.small { margin: 0 0 10px; }
+
+.badge {
+  color: #d14b3a;
+}
+
+.btn {
+  background: #2c80c9;
+  color: #fff;
+  border: 0;
+  padding: 6px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.nice {
+  margin: 10px 0 16px;
+  color: #444;
+}
+
+.block {
+  margin: 14px 0 18px;
+}
+
+.block h2 {
+  margin: 0 0 8px;
+  font-size: 24px;
+}
+
+.note {
+  color: #d14b3a;
+  margin: 0 0 8px;
+}
+
+.form label {
+  display: block;
+  margin: 10px 0 6px;
+  font-size: 12px;
+  color: #333;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  border: 1px solid #d9d9d9;
+  border-radius: 3px;
+  padding: 8px;
+  outline: none;
+  font-size: 13px;
+}
+
+.form input.email {
+  border-color: #7ad37a;
+  background: #f4fff4;
+}
+
+
+.btn-send {
+  width: 100%;
+  margin-top: 10px;
+  background: #3aa64a;
+  color: #fff;
+  border: 0;
+  padding: 10px 12px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse; 
+  margin-top: 10px;
+  border: 1px solid #cfcfcf;
+  background: #fff;
+}
+
+.table thead th {
+  background: #1f78c8;
+  color: #fff;
+  padding: 10px;
+  font-size: 13px;
+  text-align: left;
+  border: 1px solid #cfcfcf; 
+}
+
+.table tbody td {
+  padding: 10px;
+  font-size: 13px;
+  border: 1px solid #cfcfcf; 
+}
+
+.table tbody tr:nth-child(odd) {
+  background: #eaf4fb;
+}
+
+.table tbody tr:nth-child(even) {
+  background: #f5f5f5;
+}
+
+.grade {
+  font-weight: bold;
+  color: #1fa33a;
+}
+
+.footer {
+  margin-top: 12px;
+  padding: 12px 0;
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+  background: #f1f1f1;   
+  border-top: 1px solid #dcdcdc;
+}
+
